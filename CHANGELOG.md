@@ -2,6 +2,12 @@
 
 Notable changes to these standards. Versions follow [Semantic Versioning](https://semver.org/): patch for wording fixes, minor for new or expanded guidance, major for changes that reverse or remove earlier guidance.
 
+## [2.0.0] - 16 December 2026
+
+### Changed
+
+- `andrea-code-review-council` Skill: GPT Astra 6.3 replaces GPT Sol 6.1 as the OpenAI reviewer. On two past changes from Andrea's apps, each with bugs that a later review had found, both models caught all four known bugs, but Astra also found 13 other real problems where Sol found 2, in about the same time. It costs roughly five times as much per review. Codex offers no fast mode for Astra, so it runs at standard speed. In T3 Code it still runs as its own thread, with the before-and-after fingerprint catching any edit: OpenAI rates its risk of unrequested actions about the same as Sol 6.1's.
+
 ## [1.0.0] - 13 November 2026
 
 ### Changed
